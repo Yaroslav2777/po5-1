@@ -1,0 +1,22 @@
+{
+  "name": "recipe-management-api",
+  "version": "1.0.0",
+  "description": "RESTful Recipe Management API (Variant 1)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["rest", "openapi", "recipes"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-openapi-validator": "^5.4.2",
+    "swagger-ui-express": "^5.0.1",
+    "uuid": "^11.1.0",
+    "yamljs": "^0.3.0"
+  }
+}
